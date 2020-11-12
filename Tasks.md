@@ -9,5 +9,5 @@ Related Work both in senses/sensors as well as finding a gap in this field (rese
 
 Building a Web App where a user can asynchronous register (username, first and last name) and add some personal (non-personalized) anonymous information such as weight, height, etc.
 
-* Technologies: Flask Web framework, MongoDB, 
+* Technologies: Flask Web framework, MongoDB, HTML, Bootstrap
 * The asynchronous tasks can be implemented with thr *Celery* Python library I think
